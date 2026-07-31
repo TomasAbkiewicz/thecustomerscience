@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>The Customer Science — Insights que inspiran decisiones</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet"/>
+  <!-- EmailJS SDK -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- Custom cursor -->
+  <div id="cursor"></div>
+  <div id="cursor-follower"></div>
+
+  <!-- Reading progress -->
+  <div id="progress-bar"></div>
+
+  <!-- =============================================
+       NAVIGATION
+  ============================================== -->
+  <header id="nav">
+    <a href="#hero" class="nav-logo">
+      the<strong>customer</strong>science
+    </a>
+
+    <nav class="nav-links" id="nav-links">
+      <a href="#about">nosotros</a>
+      <a href="#services">servicios</a>
+      <a href="#process">enfoque</a>
+      <a href="#clients">clientes</a>
+      <a href="#contact">contacto</a>
+    </nav>
+
+    <a href="#contact" class="nav-cta">Agendar reunión →</a>
+
+    <button id="hamburger" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- Mobile menu -->
+  <div id="mobile-menu">
+    <button id="mobile-close">✕</button>
+    <nav>
+      <a href="#about"    class="mob-link">Nosotros</a>
+      <a href="#services" class="mob-link">Servicios</a>
+      <a href="#process"  class="mob-link">Enfoque</a>
+      <a href="#clients"  class="mob-link">Clientes</a>
+      <a href="#contact"  class="mob-link">Contacto</a>
+    </nav>
+    <div class="mob-blob"></div>
+  </div>
+
+  <!-- =============================================
+       HERO
+  ============================================== -->
+  <section id="hero">
+
+    <!-- Floating geometric shapes -->
+    <div class="geo geo-circle-outline" aria-hidden="true"></div>
+    <div class="geo geo-half-circle"    aria-hidden="true"></div>
+    <div class="geo geo-starburst"      aria-hidden="true">
+      <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <line x1="60" y1="4"  x2="60" y2="116" stroke="#F5E642" stroke-width="2.5"/>
+        <line x1="4"  y1="60" x2="116" y2="60" stroke="#F5E642" stroke-width="2.5"/>
+        <line x1="18.7" y1="18.7" x2="101.3" y2="101.3" stroke="#F5E642" stroke-width="2.5"/>
+        <line x1="101.3" y1="18.7" x2="18.7" y2="101.3" stroke="#F5E642" stroke-width="2.5"/>
+        <line x1="10" y1="40" x2="110" y2="80" stroke="#F5E642" stroke-width="1.5"/>
+        <line x1="10" y1="80" x2="110" y2="40" stroke="#F5E642" stroke-width="1.5"/>
+        <line x1="40" y1="10" x2="80" y2="110" stroke="#F5E642" stroke-width="1.5"/>
+        <line x1="80" y1="10" x2="40" y2="110" stroke="#F5E642" stroke-width="1.5"/>
+      </svg>
+    </div>
+    <div class="geo geo-dot-grid" aria-hidden="true"></div>
+    <div class="geo geo-bracket" aria-hidden="true">{ }</div>
+
+    <div class="hero-blob" aria-hidden="true"></div>
+
+    <div class="hero-content">
+      <span class="hero-pill">Conectando Insights &amp; Estrategia</span>
+
+      <h1 class="hero-title">
+        <span class="line l1">insights</span>
+        <span class="line l2">que<em>inspiran</em></span>
+        <span class="line l3">decisiones.</span>
+      </h1>
+
+      <p class="hero-sub">
+        Identificamos las tensiones que guían comportamientos.<br/>
+        Generamos insights accionables para tu negocio.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#contact" class="btn-black">
+          Hablemos
+          <span class="btn-arrow">→</span>
+        </a>
+        <a href="#services" class="btn-outline">Ver servicios</a>
+      </div>
+    </div>
+
+    <!-- Abstract visual -->
+    <div class="hero-visual" aria-hidden="true">
+      <div class="hv-ring hv-ring-1"></div>
+      <div class="hv-ring hv-ring-2"></div>
+      <div class="hv-ring hv-ring-3"></div>
+      <div class="hv-center"><span>TCS</span></div>
+      <div class="data-pill dp1">+30 años de experiencia</div>
+      <div class="data-pill dp2">LATAM &amp; Global</div>
+      <div class="data-pill dp3">So What? First</div>
+    </div>
+
+    <div class="hero-scroll">
+      <div class="scroll-track"><div class="scroll-thumb"></div></div>
+      <span>scroll</span>
+    </div>
+
+  </section>
+
+  <!-- =============================================
+       TICKER
+  ============================================== -->
+  <div class="ticker-strip" aria-hidden="true">
+    <div class="ticker-inner">
+      <span>Innovación</span><span class="dot">●</span>
+      <span>Behavior</span><span class="dot">●</span>
+      <span>Branding</span><span class="dot">●</span>
+      <span>CX / UX</span><span class="dot">●</span>
+      <span>Focus Groups</span><span class="dot">●</span>
+      <span>Etnografía</span><span class="dot">●</span>
+      <span>Customer Analytics</span><span class="dot">●</span>
+      <span>Modelos Predictivos</span><span class="dot">●</span>
+      <span>Job to Be Done</span><span class="dot">●</span>
+      <span>NPS &amp; CX</span><span class="dot">●</span>
+      <span>Innovación</span><span class="dot">●</span>
+      <span>Behavior</span><span class="dot">●</span>
+      <span>Branding</span><span class="dot">●</span>
+      <span>CX / UX</span><span class="dot">●</span>
+      <span>Focus Groups</span><span class="dot">●</span>
+      <span>Etnografía</span><span class="dot">●</span>
+      <span>Customer Analytics</span><span class="dot">●</span>
+      <span>Modelos Predictivos</span><span class="dot">●</span>
+      <span>Job to Be Done</span><span class="dot">●</span>
+      <span>NPS &amp; CX</span><span class="dot">●</span>
+    </div>
+  </div>
+
+  <!-- =============================================
+       ABOUT
+  ============================================== -->
+  <section id="about">
+
+    <div class="about-label-col">
+      <span class="section-tag vertical-text">nosotros</span>
+    </div>
+
+    <div class="about-main">
+      <div class="about-text-block" data-aos>
+        <p class="about-big">
+          Empatizamos<br/>
+          para <mark>diseñar</mark><br/>
+          mejores productos,<br/>
+          experiencias y<br/>
+          comunicaciones.
+        </p>
+        <p class="about-body">
+          Somos una consultora especializada en investigación de mercado y comportamiento del consumidor.
+          Nuestro enfoque va más allá del dato: buscamos el <strong>So What</strong> —
+          las implicancias reales que permiten tomar decisiones con impacto.
+        </p>
+        <p class="about-body">
+          Más de 30 años de experiencia en Consumo Masivo, Retail, Servicios, Food Industry,
+          Telcos, Fidelización, Educación, Farma, Agro y B2B.
+        </p>
+      </div>
+
+      <div class="about-right" data-aos data-aos-delay="100">
+        <!-- Profile card -->
+        <div class="profile-card">
+          <div class="profile-card-top">
+            <div class="profile-initial">AA</div>
+            <div>
+              <strong>Ariel Abkiewicz</strong>
+              <span>Founder &amp; Lead Researcher</span>
+            </div>
+          </div>
+          <p>
+            Partnership para acompañar al negocio en la toma de decisiones.
+            Con perspectiva de negocios real, basada en más de tres décadas
+            cruzando categorías, mercados y metodologías. Mi rol es ser
+            tu socio estratégico, no solo tu proveedor de datos.
+          </p>
+          <a href="https://www.linkedin.com/in/arielabkiewicz/" target="_blank" rel="noopener" class="profile-linkedin">
+            Ver en LinkedIn →
+          </a>
+        </div>
+
+        <!-- Pillars -->
+        <div class="about-pillars">
+          <div class="pillar">
+            <span class="pillar-icon">🔍</span>
+            <div>
+              <strong>Insights Accionables</strong>
+              <p>Comprensión profunda de la Cultura para conectar con el negocio.</p>
+            </div>
+          </div>
+          <div class="pillar">
+            <span class="pillar-icon">🤝</span>
+            <div>
+              <strong>Perspectiva de Negocios</strong>
+              <p>So What? Implicancias y accionabilidad a partir de cada hallazgo.</p>
+            </div>
+          </div>
+          <div class="pillar">
+            <span class="pillar-icon">🎯</span>
+            <div>
+              <strong>Relevancia &amp; Diferenciación</strong>
+              <p>Claves de conexión con impacto para el desarrollo de propuestas de valor.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stats -->
+    <div class="about-stats-row" data-aos>
+      <div class="stat-box">
+        <strong class="stat-num" data-count="30">0</strong><sup>+</sup>
+        <span>años de experiencia</span>
+      </div>
+      <div class="stat-box accent">
+        <strong class="stat-num" data-count="10">0</strong><sup>+</sup>
+        <span>industrias</span>
+      </div>
+      <div class="stat-box">
+        <strong class="stat-num" data-count="100">0</strong><sup>+</sup>
+        <span>proyectos completados</span>
+      </div>
+      <div class="stat-box">
+        <strong class="stat-num" data-count="5">0</strong>
+        <span>países de operación</span>
+      </div>
+    </div>
+
+    <!-- Expertise chips -->
+    <div class="expertise-chips" data-aos>
+      <span class="chip chip-accent">Consumo Masivo</span>
+      <span class="chip">Retail</span>
+      <span class="chip">Servicios</span>
+      <span class="chip chip-accent">Food Industry</span>
+      <span class="chip">Telcos</span>
+      <span class="chip">Fidelización</span>
+      <span class="chip chip-accent">Farma</span>
+      <span class="chip">Educación</span>
+      <span class="chip">Agro</span>
+      <span class="chip">B2B</span>
+    </div>
+
+  </section>
+
+  <!-- =============================================
+       SERVICES
+  ============================================== -->
+  <section id="services">
+
+    <div class="services-header" data-aos>
+      <span class="section-tag">/ servicios /</span>
+      <h2 class="services-title">Full range<br/>de soluciones<br/><em>a medida.</em></h2>
+      <p class="services-desc">
+        Mirada granular. Relatos creativos.<br/>
+        Combinamos técnica y rigor con sensibilidad
+        estratégica para generar outputs que fortalecen
+        e impulsan el negocio.
+      </p>
+    </div>
+
+    <!-- INNOVACIÓN -->
+    <div class="method-block" data-aos>
+      <div class="method-label">
+        <span class="method-tag">INNOVACIÓN</span>
+        <div class="method-line"></div>
+      </div>
+      <div class="method-cards four-col">
+        <article class="svc-card svc-large">
+          <span class="svc-num">01</span>
+          <h3>Identificación de Oportunidades &amp; Buyer Persona</h3>
+          <p>Detectamos espacios de crecimiento no visibles. Construimos el mapa real del consumidor que toma la decisión de compra.</p>
+          <div class="svc-tags"><span>Job to Be Done</span><span>Segmentación</span></div>
+          <div class="svc-arrow">↗</div>
+        </article>
+        <article class="svc-card">
+          <span class="svc-num">02</span>
+          <h3>Desarrollo y Evaluación de Conceptos</h3>
+          <p>Del insight a la idea validada. Reducimos el riesgo de lanzamiento con metodologías probadas.</p>
+          <div class="svc-tags"><span>Concept Test</span><span>Go-to-market</span></div>
+          <div class="svc-arrow">↗</div>
+        </article>
+        <article class="svc-card">
+          <span class="svc-num">03</span>
+          <h3>Evaluación de Productos</h3>
+          <p>Testeamos prototipos y productos en contextos reales para optimizar antes del lanzamiento.</p>
+          <div class="svc-tags"><span>Product Test</span><span>Innovation</span></div>
+          <div class="svc-arrow">↗</div>
+        </article>
+      </div>
+    </div>
+
+    <!-- BEHAVIOR -->
+    <div class="method-block" data-aos data-aos-delay="60">
+      <div class="method-label">
+        <span class="method-tag">BEHAVIOR</span>
+        <div class="method-line"></div>
+      </div>
+      <div class="method-cards four-col">
+        <article class="svc-card svc-accent">
+          <span class="svc-num">04</span>
+          <h3>Sesgos Cognitivos &amp; Procesos de Decisión</h3>
+          <p>Más allá de lo dicho: las claves del comportamiento real. Identificamos sesgos cognitivos y de influencia social que mueven la aguja.</p>
+          <div class="svc-tags"><span>Behavioral Econ.</span><span>Nudges</span></div>
+          <div class="svc-arrow">↗</div>
+        </article>
+        <article class="svc-card svc-large svc-accent">
+          <span class="svc-num">05</span>
+          <h3>Procesos de Decisión de Compra &amp; Nudges</h3>
+          <p>Mapeamos el camino real hacia la compra y diseñamos nudges para influir en el momento decisivo. Aplicamos ciencia del comportamiento a estrategias de negocio concretas.</p>
+          <div class="svc-tags"><span>Shopper</span><span>Point of Sale</span><span>Behavior Design</span></div>
+          <div class="svc-arrow">↗</div>
+        </article>
+      </div>
+    </div>
+
+    <!-- BRANDING -->
+    <div class="method-block" data-aos data-aos-delay="80">
+      <div class="method-label">
+        <span class="method-tag">BRANDING</span>
+        <div class="method-line"></div>
+      </div>
+      <div class="method-cards four-col">
+        <article class="svc-card">
+          <span class="svc-num">06</span>
+          <h3>Sistema de Identidad de Marca</h3>
+          <p>Beneficios funcionales, emocionales y de expresión. Claves de posicionamiento y construcción de marca.</p>
+          <div class="svc-tags"><span>Brand Equity</span><span>Posicionamiento</span></div>
+          <div class="svc-arrow">↗</div>
+        </article>
+        <article class="svc-card">
+          <span class="svc-num">07</span>
+          <h3>Brand Audits &amp; Medición de Marca</h3>
+          <p>Diagnóstico integral del estado de salud de tu marca y tracking de evolución en el tiempo.</p>
+          <div class="svc-tags"><span>Brand Health</span><span>Tracking</span></div>
+          <div class="svc-arrow">↗</div>
+        </article>
+        <article class="svc-card">
+          <span class="svc-num">08</span>
+          <h3>Evaluación de Creatividad</h3>
+          <p>Testeamos piezas, campañas y conceptos creativos antes de que salgan al mercado.</p>
+          <div class="svc-tags"><span>Copy Test</span><span>Comunicación</span></div>
+          <div class="svc-arrow">↗</div>
+        </article>
+      </div>
+    </div>
+
+    <!-- CX / UX -->
+    <div class="method-block" data-aos data-aos-delay="100">
+      <div class="method-label">
+        <span class="method-tag">CX / UX</span>
+        <div class="method-line"></div>
+      </div>
+      <div class="method-cards four-col">
+        <article class="svc-card svc-large">
+          <span class="svc-num">09</span>
+          <h3>Customer Journey Mapping &amp; Diagnósticos de Experiencia</h3>
+          <p>Mapeamos cada touchpoint del consumidor para identificar fricciones, oportunidades y momentos que importan. Diagnósticos integrales de la experiencia con tu marca o producto.</p>
+          <div class="svc-tags"><span>CX</span><span>Journey</span><span>Touchpoints</span></div>
+          <div class="svc-arrow">↗</div>
+        </article>
+        <article class="svc-card">
+          <span class="svc-num">10</span>
+          <h3>Mystery Shoppers &amp; Mediciones NPS</h3>
+          <p>Evaluación encubierta de la experiencia real + métricas de lealtad y satisfacción.</p>
+          <div class="svc-tags"><span>Mystery</span><span>NPS</span><span>CSAT</span></div>
+          <div class="svc-arrow">↗</div>
+        </article>
+        <article class="svc-card">
+          <span class="svc-num">11</span>
+          <h3>UX Research &amp; Think Aloud</h3>
+          <p>Acompañamientos y sesiones de pensamiento en voz alta para optimizar productos digitales.</p>
+          <div class="svc-tags"><span>UX</span><span>Digital</span><span>Usabilidad</span></div>
+          <div class="svc-arrow">↗</div>
+        </article>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- =============================================
+       PROCESS / ENFOQUE
+  ============================================== -->
+  <section id="process">
+
+    <div class="process-intro" data-aos>
+      <span class="section-tag">/ enfoque /</span>
+      <h2>¿Cuali? ¿Cuanti?<br/>¿Etno? ¿Agile?<br/><em>Lo que necesites.</em></h2>
+      <p class="process-desc">
+        No repetimos fórmulas ni lugares comunes.
+        Diseñamos cada proyecto desde cero, eligiendo
+        el abordaje más eficiente para responder
+        las preguntas que realmente importan.
+      </p>
+    </div>
+
+    <div class="process-grid">
+
+      <div class="process-col" data-aos data-aos-delay="0">
+        <div class="process-col-header qual-col">
+          <span>Abordajes Cualitativos</span>
+        </div>
+        <div class="process-items">
+          <div class="process-item">
+            <span class="pi-arrow">→</span>
+            <span>Observaciones etnográficas</span>
+          </div>
+          <div class="process-item">
+            <span class="pi-arrow">→</span>
+            <span>Shop Alongs &amp; Etnografías Móviles</span>
+          </div>
+          <div class="process-item">
+            <span class="pi-arrow">→</span>
+            <span>Entrevistas en profundidad</span>
+          </div>
+          <div class="process-item">
+            <span class="pi-arrow">→</span>
+            <span>Focus Groups</span>
+          </div>
+          <div class="process-item">
+            <span class="pi-arrow">→</span>
+            <span>Netnografía &amp; Social Listening</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="process-col" data-aos data-aos-delay="80">
+        <div class="process-col-header quant-col">
+          <span>Abordajes Cuantitativos</span>
+        </div>
+        <div class="process-items">
+          <div class="process-item">
+            <span class="pi-arrow">→</span>
+            <span>Encuestas face to face y online</span>
+          </div>
+          <div class="process-item">
+            <span class="pi-arrow">→</span>
+            <span>A/B Testing</span>
+          </div>
+          <div class="process-item">
+            <span class="pi-arrow">→</span>
+            <span>Customer Data Analytics</span>
+          </div>
+          <div class="process-item">
+            <span class="pi-arrow">→</span>
+            <span>Modelos predictivos</span>
+          </div>
+          <div class="process-item">
+            <span class="pi-arrow">→</span>
+            <span>Segmentación &amp; Cluster Analysis</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Philosophy quote -->
+      <div class="process-quote" data-aos data-aos-delay="160">
+        <blockquote>
+          "Las marcas son capaces de construir y cambiar realidades. Ese gran poder debe motivar
+          <strong>decisiones conscientes</strong> que resuelvan necesidades reales."
+        </blockquote>
+        <div class="process-steps-mini">
+          <div class="mini-step"><span>01</span><p>Brief &amp; Diseño metodológico</p></div>
+          <div class="mini-step"><span>02</span><p>Campo y recolección rigurosa</p></div>
+          <div class="mini-step"><span>03</span><p>Análisis y síntesis creativa</p></div>
+          <div class="mini-step"><span>04</span><p>So What? Recomendaciones accionables</p></div>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- =============================================
+       CLIENTS
+  ============================================== -->
+  <section id="clients">
+    <div class="clients-header" data-aos>
+      <span class="section-tag">/ clientes /</span>
+      <p>Algunas de las marcas que confiaron en The Customer Science</p>
+    </div>
+
+    <div class="clients-grid">
+      <div class="client-item" data-aos data-aos-delay="0">   <span>Unilever</span></div>
+      <div class="client-item" data-aos data-aos-delay="40">  <span>Nestlé</span></div>
+      <div class="client-item" data-aos data-aos-delay="80">  <span>Danone</span></div>
+      <div class="client-item" data-aos data-aos-delay="120"> <span>Samsung</span></div>
+      <div class="client-item" data-aos data-aos-delay="160"> <span>Coca-Cola</span></div>
+      <div class="client-item" data-aos data-aos-delay="200"> <span>P&amp;G</span></div>
+      <div class="client-item" data-aos data-aos-delay="240"> <span>L'Oréal</span></div>
+      <div class="client-item" data-aos data-aos-delay="280"> <span>MercadoLibre</span></div>
+      <div class="client-item" data-aos data-aos-delay="320"> <span>Telecom</span></div>
+      <div class="client-item" data-aos data-aos-delay="360"> <span>Banco Galicia</span></div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       CONTACT
+  ============================================== -->
+  <section id="contact">
+
+    <span class="contact-bg-text" aria-hidden="true">hablemos</span>
+
+    <div class="contact-inner">
+      <div class="contact-left" data-aos>
+        <span class="section-tag">/ contacto /</span>
+        <h2>Nos gustaría<br/>trabajar<br/><em>con vos.</em></h2>
+        <p>
+          Tenemos presencia y operamos a lo largo y a lo ancho
+          de LATAM. Contanos tu desafío y diseñamos juntos
+          la investigación que te dará las respuestas.
+        </p>
+        <div class="contact-details">
+          <a href="mailto:ariel@thecustomerscience.com">
+            ariel@thecustomerscience.com
+          </a>
+          <a href="https://wa.me/5491167698066" target="_blank" rel="noopener">
+            WhatsApp →
+          </a>
+          <a href="https://www.linkedin.com/in/arielabkiewicz/" target="_blank" rel="noopener">
+            LinkedIn →
+          </a>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contact-form" novalidate data-aos data-aos-delay="100">
+        <!-- EmailJS status message -->
+        <div id="form-status" class="form-status" aria-live="polite"></div>
+
+        <div class="form-row two-col">
+          <div class="field">
+            <label for="f-name">Nombre y apellido *</label>
+            <input type="text" id="f-name" name="from_name" placeholder="Tu nombre completo" required/>
+          </div>
+          <div class="field">
+            <label for="f-company">Empresa</label>
+            <input type="text" id="f-company" name="company" placeholder="Nombre de la empresa"/>
+          </div>
+        </div>
+
+        <div class="form-row two-col">
+          <div class="field">
+            <label for="f-email">Mail *</label>
+            <input type="email" id="f-email" name="reply_to" placeholder="tu@empresa.com" required/>
+          </div>
+          <div class="field">
+            <label for="f-phone">Celular</label>
+            <input type="tel" id="f-phone" name="phone" placeholder="+54 11 6769-8066"/>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="f-service">Servicio de interés</label>
+            <select id="f-service" name="service">
+              <option value="" disabled selected>Seleccioná un área</option>
+              <option>Innovación / Buyer Persona / Job to Be Done</option>
+              <option>Behavior / Sesgos / Nudges</option>
+              <option>Branding / Brand Equity / Creatividad</option>
+              <option>CX / UX / Customer Journey</option>
+              <option>Abordajes Cualitativos</option>
+              <option>Abordajes Cuantitativos / Analytics</option>
+              <option>Consultoría estratégica integral</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="f-message">Contanos tu desafío</label>
+            <textarea id="f-message" name="message" rows="4" placeholder="¿Qué decisión necesitás tomar? ¿Cuál es el desafío de negocio?"></textarea>
+          </div>
+        </div>
+
+        <button type="submit" class="btn-submit" id="submit-btn">
+          <span class="btn-submit-text">Envianos un mensaje</span>
+          <span class="btn-submit-arrow">→</span>
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- =============================================
+       FOOTER
+  ============================================== -->
+  <footer>
+    <div class="footer-logo">
+      the<strong>customer</strong>science
+    </div>
+    <div class="footer-center">
+      © 2025 The Customer Science — Buenos Aires, Argentina
+    </div>
+    <div class="footer-right">
+      <a href="https://www.linkedin.com/in/arielabkiewicz/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://wa.me/5491167698066" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="mailto:ariel@thecustomerscience.com">Email</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
